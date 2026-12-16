@@ -1,0 +1,15 @@
+@charset="UTF-8";
+
+body{
+    background-color: rgb(30, 210, 180);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+h1{color: chocolate;
+    background-color: black;
+
+}
+
+p{
+    text-align: justify;
+}
